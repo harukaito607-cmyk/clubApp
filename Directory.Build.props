@@ -1,0 +1,7 @@
+<Project>
+  <!-- Le dossier TP-GestionActivites contient une solution séparée (TP Gestion des activités).
+       On l'exclut des fichiers compilés automatiquement par clubApp.csproj. -->
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);TP-GestionActivites/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>
