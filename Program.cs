@@ -15,5 +15,13 @@ static class Program
         // see https://aka.ms/applicationconfiguration.
         ApplicationConfiguration.Initialize();
         Application.Run(new Form1());
-    }    
+    }
+
+    /// <summary>
+    ///  Prints "hello world".
+    /// </summary>
+    public static void HelloWorld()
+    {
+        Console.WriteLine("hello world");
+    }
 }
